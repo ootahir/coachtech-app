@@ -12,12 +12,16 @@ $ docker-compose up -d --build
 
 ```bash
 $ docker-compose exec php bash
-$ cd /var/www
 $ composer install
 $ cp .env.example .env
 $ php artisan key:generate
 $ php artisan migrate
 $ php artisan db:seed
+$ docker-compose exec php composer install
+$ docker-compose exec php php artisan key:generate
+$ docker-compose exec php php artisan migrate --seed
+$ docker-compose exec php php artisan storage:link  # シンボリックリンク作成
+
 ```
 
 ## 開発環境
