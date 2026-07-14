@@ -11,18 +11,27 @@ $ docker-compose up -d --build
 ## Laravel環境構築
 
 ```bash
+$ cp src/.env.example src/.env
 $ docker-compose exec php bash
+$ cd /var/www
 $ composer install
-$ cp .env.example .env
 $ php artisan key:generate
-$ php artisan migrate
-$ php artisan db:seed
-$ docker-compose exec php composer install
-$ docker-compose exec php php artisan key:generate
-$ docker-compose exec php php artisan migrate --seed
-$ docker-compose exec php php artisan storage:link  # シンボリックリンク作成
-
+$ php artisan migrate --seed
+$ php artisan storage:link
 ```
+## Stripe設定（決済機能を使う場合）
+
+`.env` に以下を設定してください（値はStripeダッシュボードのテスト用キー）。
+
+```env
+STRIPE_KEY=pk_test_xxx
+STRIPE_SECRET=sk_test_xxx
+
+### Stripe動作確認
+
+1. 商品購入画面から購入を実行する
+2. Stripe Checkoutへリダイレクトされることを確認する
+3. テストカード番号 `4242 4242 4242 4242` を使って決済完了を確認する
 
 ## 開発環境
 
