@@ -1,0 +1,358 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Hiragino Kaku Gothic ProN", "Yu Gothic", "Meiryo", sans-serif;
+    background: #f1f1f1;
+    color: #222;
+}
+
+.site-header {
+    background: #000;
+    border-bottom: 1px solid #d4d4d4;
+}
+
+.site-header__inner {
+    max-width: 1280px;
+    margin: 0 auto;
+    min-height: 50px;
+    padding: 7px 16px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.site-logo {
+    display: inline-flex;
+    align-items: center;
+    line-height: 0;
+    text-decoration: none;
+}
+
+.site-logo__image {
+    height: 27px;
+    width: auto;
+}
+
+.site-search {
+    flex: 1;
+    max-width: 300px;
+}
+
+.site-search__input {
+    width: 100%;
+    height: 28px;
+    border: none;
+    border-radius: 4px;
+    padding: 0 12px;
+    font-size: 12px;
+}
+
+.site-nav {
+    margin-left: auto;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.site-nav__logout-form {
+    margin: 0;
+}
+
+.site-nav__link {
+    color: #fff;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.site-nav__link--button {
+    border: none;
+    background: transparent;
+    padding: 0;
+    cursor: pointer;
+    font-family: inherit;
+}
+
+.site-nav__button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 46px;
+    height: 26px;
+    padding: 0 8px;
+    border: 1px solid #111;
+    border-radius: 4px;
+    background: #fff;
+    color: #000;
+    text-decoration: none;
+    font-size: 12px;
+}
+
+.purchase-page {
+    padding: 42px 16px 40px;
+}
+
+.purchase-layout {
+    width: min(100%, 960px);
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 320px;
+    justify-content: center;
+    column-gap: 40px;
+}
+
+.purchase-main {
+    min-width: 0;
+    max-width: 600px;
+}
+
+.purchase-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 24px;
+    padding-bottom: 22px;
+    border-bottom: 1px solid #9a9a9a;
+}
+
+.purchase-item__image {
+    width: 128px;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-radius: 2px;
+    display: block;
+}
+
+.purchase-item__image--placeholder {
+    background: #c9c9c9;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px;
+    color: #222;
+}
+
+.purchase-item__meta {
+    padding-top: 4px;
+}
+
+.purchase-item__name {
+    margin: 0;
+    font-size: 34px;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.purchase-item__price {
+    margin: 8px 0 0;
+    font-size: 38px;
+    line-height: 1.1;
+}
+
+.purchase-section {
+    border-bottom: 1px solid #9a9a9a;
+}
+
+.purchase-section__head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.purchase-section__title {
+    margin: 0;
+    padding: 16px 0 0;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.purchase-section__body {
+    padding: 16px 0 24px 46px;
+}
+
+.purchase-select {
+    width: 160px;
+    height: 22px;
+    border: 1px solid #8f8f8f;
+    border-radius: 2px;
+    background: #fff;
+    padding: 0 8px;
+    font-size: 10px;
+    font-family: inherit;
+}
+
+.purchase-section__edit {
+    color: #0073cc;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+.purchase-address__postal,
+.purchase-address__text {
+    margin: 0;
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 1.5;
+}
+
+.purchase-summary {
+    padding-top: 2px;
+}
+
+.purchase-summary__table {
+    border: 1px solid #9a9a9a;
+    background: #f3f3f3;
+}
+
+.purchase-summary__row {
+    min-height: 74px;
+    padding: 10px 26px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.purchase-summary__row+.purchase-summary__row {
+    border-top: 1px solid #9a9a9a;
+}
+
+.purchase-summary__label {
+    margin: 0;
+    font-size: 13px;
+    line-height: 1.2;
+}
+
+.purchase-summary__value {
+    margin: 0;
+    font-size: 30px;
+    line-height: 1.2;
+}
+
+.purchase-summary__submit {
+    width: 100%;
+    height: 42px;
+    border: none;
+    border-radius: 4px;
+    margin-top: 30px;
+    background: #ff5656;
+    color: #fff;
+    font-size: 28px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+@media (max-width: 1024px) {
+    .purchase-layout {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 22px;
+        width: min(100%, 640px);
+    }
+
+    .purchase-summary {
+        max-width: 560px;
+    }
+
+    .purchase-summary__submit {
+        margin-top: 24px;
+    }
+}
+
+@media (max-width: 768px) {
+    .site-header__inner {
+        min-height: auto;
+        padding: 10px 12px;
+        gap: 12px;
+        flex-wrap: wrap;
+    }
+
+    .site-logo__image {
+        height: 26px;
+    }
+
+    .site-search {
+        order: 3;
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .site-nav {
+        margin-left: auto;
+        gap: 10px;
+    }
+
+    .site-nav__link {
+        font-size: 16px;
+    }
+
+    .site-nav__button {
+        font-size: 12px;
+    }
+
+    .purchase-page {
+        padding: 18px 12px 30px;
+    }
+
+    .purchase-item {
+        gap: 14px;
+        padding-bottom: 18px;
+    }
+
+    .purchase-item__image {
+        width: 110px;
+    }
+
+    .purchase-item__image--placeholder {
+        font-size: 16px;
+    }
+
+    .purchase-item__name {
+        font-size: 22px;
+    }
+
+    .purchase-item__price {
+        margin-top: 8px;
+        font-size: 24px;
+    }
+
+    .purchase-section__title {
+        padding-top: 16px;
+        font-size: 18px;
+    }
+
+    .purchase-section__body {
+        padding: 14px 0 18px 8px;
+    }
+
+    .purchase-select {
+        width: 100%;
+        max-width: 230px;
+    }
+
+    .purchase-section__edit {
+        font-size: 14px;
+    }
+
+    .purchase-address__postal,
+    .purchase-address__text {
+        font-size: 14px;
+    }
+
+    .purchase-summary__row {
+        min-height: 78px;
+        padding: 10px 14px;
+    }
+
+    .purchase-summary__label,
+    .purchase-summary__value {
+        font-size: 16px;
+    }
+
+    .purchase-summary__submit {
+        height: 48px;
+        margin-top: 14px;
+        font-size: 22px;
+    }
+}
