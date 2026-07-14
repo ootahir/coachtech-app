@@ -22,14 +22,16 @@ $ php artisan db:seed
 
 ## 開発環境
 
-- アプリトップ（商品一覧）：http://localhost/
-- 商品詳細：http://localhost/item/{item_id}
-- 会員登録：http://localhost/register
-- ログイン：http://localhost/login
-- マイページ：http://localhost/mypage
-- 商品出品：http://localhost/sell
-- phpMyAdmin：http://localhost:8080
-- MailHog：http://localhost:8025
+- 商品一覧画面（トップ画面）：http://localhost/
+- 会員登録画面：http://localhost/register
+- ログイン画面：http://localhost/login
+- 商品詳細画面：http://localhost/item/{item_id}
+- 商品購入画面：http://localhost/purchase/{item_id}
+- 送付先住所変更画面：http://localhost/purchase/address/{item_id}
+- 商品出品画面：http://localhost/sell
+- プロフィール画面：http://localhost/mypage
+- プロフィール編集画面（設定画面）：http://localhost/mypage/profile
+
 
 ## 使用技術（実行環境）
 
